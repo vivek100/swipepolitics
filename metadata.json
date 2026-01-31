@@ -1,0 +1,5 @@
+{
+  "name": "SwipeLearn",
+  "description": "A TikTok-style micro-learning platform for civic engagement with swipe gestures, analytics, and personalized feeds.",
+  "requestFramePermissions": []
+}
